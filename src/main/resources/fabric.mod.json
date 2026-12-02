@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "espclient",
+  "version": "1.0.0",
+  "name": "ESP Client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.ESPClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
